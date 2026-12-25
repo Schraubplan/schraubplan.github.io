@@ -1,5 +1,5 @@
 // Startseite immer frisch aus dem Netz (sonst aus dem Speicher). Spieldaten holt und speichert die Seite selbst.
-const C='kuen',KERN=['./','three.min.js?v=160','schrift500.woff2','schrift600.woff2','schrift700.woff2','manifest.webmanifest','icon-192.png'];
+const C='kuen',KERN=['./','spiel.html','three.min.js?v=160','schrift500.woff2','schrift600.woff2','schrift700.woff2','manifest.webmanifest','icon-192.png'];
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 const merk=(q,r)=>caches.open(C).then(c=>c.put(q,r)).catch(()=>{}),such=(q,o)=>caches.open(C).then(c=>c.match(q,o)).catch(()=>{});
